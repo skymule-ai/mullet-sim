@@ -7,10 +7,6 @@ simulation:
   headless: true
   ros_domain_id: 42
   namespace_prefix: uav
-  # PX4 1.17 reads Gazebo Harmonic's magnetic declination with the sign flipped (-2.6 degrees here)
-  # and then adds the real one, so every drone believes it points 6 degrees too far clockwise.
-  # Use the declination the simulated magnetometer really shows. Valid at this world's origin only.
-  px4_params: [EKF2_DECL_TYPE=0, EKF2_MAG_DECL=-2.6]
   xrce_agent:
     transport: udp4
     port: 8888
