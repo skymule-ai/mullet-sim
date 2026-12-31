@@ -117,7 +117,7 @@ Build the fleet (models and worlds are discovered from local PX4 images), press 
 ./stop.sh
 ```
 
-`--headless` forces `HEADLESS=1` (no Gazebo window), skips tmux, starts one `mullet_core` per drone in the background (logs in the container's `/tmp/runtime/core_<N>.log`) when `session.windows` has `core`, waits until every drone publishes `/mullet/heartbeat` (drone ids `uav_<instance>`), then returns with the simulation running. `--domain N` sets the ROS domain for the whole run, over the config. [`config/paddock.yaml`](config/paddock.yaml) is two X500s under `/uav_1` and `/uav_2`. [`config/duetto.yaml`](config/duetto.yaml) is three X500s with a depth camera, for mullet-duetto, which mounts the `yard` world it names.
+`--headless` forces `HEADLESS=1` (no Gazebo window), skips tmux, starts one `mullet_core` per drone in the background (logs in the container's `/tmp/runtime/core_<N>.log`) when `session.windows` has `core`, waits until every drone publishes `/mullet/heartbeat` (drone ids `uav_<instance>`), then returns with the simulation running. `--domain N` sets the ROS domain for the whole run, over the config. [`config/paddock.yaml`](config/paddock.yaml) is two X500s under `/uav_1` and `/uav_2`.
 
 Use it as:
 
